@@ -24,31 +24,6 @@ load_dotenv()
 DEFAULT_BOT_TOKEN = "9206818156:AAFZ-CMGu7xkJbf14TAmCZ6ecgtH1K21K0k"
 
 
-SMS_PROVIDERS = {
-    "mrsxsms": {
-        "base_url": "https://api.mrsxsms.com",  "endpoints": {
-            "get_number": "/v1/number",
-            "get_status": "/v1/status"
-        },
-        "header_format": {"Authorization": "Bearer {api_key}"}
-    }
-}
-
-def get_provider_config(provider_name):
-    return SMS_PROVIDERS.get(provider_name.lower())
-
-def make_sms_request(panel_id, action, api_key, **params):
-    # এই অংশটি ডাইনামিক রিকোয়েস্ট পাঠাবে
-    panel = SMS_PROVIDERS.get(provider_name)
-    if not panel:
-        return None
-    
-    url = f"{panel['base_url']}{panel['endpoints'][action]}"
-    headers = panel["header_format"].format(api_key=api_key)
-
-    response = requests.get(url, headers=headers, params=params)
-    return response.json()
-
 def _resolve_bot_token():
     """Use the env token when Telegram accepts it, else fall back to the built-in one."""
     env_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
