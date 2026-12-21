@@ -789,7 +789,7 @@ bot_settings = {
     "refer_reward": 0.2,
     "cooldown": 10,
     "num_req": 1,
-    "support_link": "@Arman_Arafat",
+    "support_link": "https://t.me/@Arman_Arafat",
     "w_methods": ["Binance", "Nagad", "bKash"],
     "w_group": "", 
     
