@@ -1,3 +1,4 @@
 requests
 pyotp
 python-dotenv
+pyTelegramBotAPI
