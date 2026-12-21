@@ -904,7 +904,7 @@ def group_buttons(group):
 
 
 def is_number_api_panel(panel):
-    return panel.get("type") in NUMBER_API_PANEL_TYPES
+    return True
 
 def get_number_panel_headers(panel):
     api_key = panel.get("api_key", "").strip()
