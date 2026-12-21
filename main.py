@@ -21,7 +21,7 @@ load_dotenv()
 # ==========================================
 # Configuration (Token & Owner ID)
 # ==========================================
-DEFAULT_BOT_TOKEN = "bot-token"
+DEFAULT_BOT_TOKEN = "9206818156:AAFZ-CMGu7xkJbf14TAmCZ6ecgtH1K21K0k"
 
 def _resolve_bot_token():
     """Use the env token when Telegram accepts it, else fall back to the built-in one."""
@@ -50,7 +50,7 @@ BASE_URL = f"https://api.telegram.org/bot{TOKEN}"
 FILE_URL = f"https://api.telegram.org/file/bot{TOKEN}/"
 
 try:
-    OWNER_ID = int(os.environ.get("OWNER_ID", "owner-id").strip())
+    OWNER_ID = int(os.environ.get("OWNER_ID", "1923787247").strip())
 except (TypeError, ValueError):
     raise RuntimeError("OWNER_ID must be set to a numeric Telegram user ID in .env or Replit Secrets")
 BOT_USERNAME = ""
