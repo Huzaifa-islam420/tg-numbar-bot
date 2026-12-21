@@ -789,7 +789,7 @@ bot_settings = {
     "refer_reward": 0.2,
     "cooldown": 10,
     "num_req": 1,
-    "support_link": "https://t.me/Ariyan_Ahamed_Ari",
+    "support_link": "https://t.me/@Arman_Arafat",
     "w_methods": ["Binance", "Nagad", "bKash"],
     "w_group": "", 
     
@@ -4252,7 +4252,7 @@ def system_settings_keyboard():
          {"text": "User Management", "icon_custom_emoji_id": "5193063022226086560", "callback_data": "user_management", "style": "primary"}],
         [{"text": f"Console SMS → Group: {'ON ✅' if bot_settings.get('console_to_group', True) else 'OFF ❌'}", "icon_custom_emoji_id": "5352694861990501856", "callback_data": "toggle_console_group", "style": "success" if bot_settings.get('console_to_group', True) else "danger"}],
         [{"text": "MRSXSMS Panel", "icon_custom_emoji_id": "5336879280578138635", "callback_data": "manage_panels", "style": "danger"}],
-        [{"text": "Ariyan Control", "icon_custom_emoji_id": "5193100774988617665", "callback_data": "abhi_control", "style": "primary"},
+        [{"text": "Arman_Arafat Control", "icon_custom_emoji_id": "5193100774988617665", "callback_data": "abhi_control", "style": "primary"},
          {"text": "Premium Emoji", "icon_custom_emoji_id": "5352552689983067014", "callback_data": "manage_emojis", "style": "success"}],
         [{"text": "Back", "icon_custom_emoji_id": "5267490665117275176", "callback_data": "back_to_admin", "style": "danger"}]
     ]}
@@ -5395,10 +5395,10 @@ def handle_message(msg):
                 else: bot_settings[key] = text
                 save_db()
                 delete_message(chat_id, msg["message_id"])
-                edit_message(chat_id, msg_id, render_body_text("🕹 <b>ARIYAN CONTROL PANEL</b>"), reply_markup=abhi_control_keyboard())
+                edit_message(chat_id, msg_id, render_body_text("🕹 <b>Arman_Arafat CONTROL PANEL</b>"), reply_markup=abhi_control_keyboard())
             except:
                 delete_message(chat_id, msg["message_id"])
-                edit_message(chat_id, msg_id, render_body_text("🕹 <b>ARIYAN CONTROL PANEL</b>\n\n❌ Invalid value!"), reply_markup=abhi_control_keyboard())
+                edit_message(chat_id, msg_id, render_body_text("🕹 <b>Arman_Arafat CONTROL PANEL</b>\n\n❌ Invalid value!"), reply_markup=abhi_control_keyboard())
             del user_states[chat_id]
             del temp_data[chat_id]
             return
@@ -5863,7 +5863,7 @@ def handle_callback(call):
     elif data == "cancel_abhi_edit":
         if chat_id in user_states: del user_states[chat_id]
         if chat_id in temp_data: del temp_data[chat_id]
-        edit_message(chat_id, msg_id, render_body_text("🕹 <b>ARIYAN CONTROL PANEL</b>"), reply_markup=abhi_control_keyboard())
+        edit_message(chat_id, msg_id, render_body_text("🕹 <b>Arman_Arafat CONTROL PANEL</b>"), reply_markup=abhi_control_keyboard())
         
     elif data == "refresh_traffic":
         send_traffic_view(chat_id, msg_id)
@@ -6738,19 +6738,19 @@ def handle_callback(call):
 
     elif data == "abhi_control":
         if chat_id in user_states: del user_states[chat_id]
-        edit_message(chat_id, msg_id, render_body_text("🕹 <b>ARIYAN CONTROL PANEL</b>"), reply_markup=abhi_control_keyboard())
+        edit_message(chat_id, msg_id, render_body_text("🕹 <b>Arman_Arafat CONTROL PANEL</b>"), reply_markup=abhi_control_keyboard())
 
     elif data == "abhi_toggle_w":
         bot_settings["withdraw_on"] = not bot_settings["withdraw_on"]
         save_db()
-        edit_message(chat_id, msg_id, render_body_text("🕹 <b>ARIYAN CONTROL PANEL</b>"), reply_markup=abhi_control_keyboard())
+        edit_message(chat_id, msg_id, render_body_text("🕹 <b>Arman_Arafat CONTROL PANEL</b>"), reply_markup=abhi_control_keyboard())
 
     elif data == "abhi_toggle_prem_emoji":
         bot_settings["premium_emoji_on"] = not bot_settings.get("premium_emoji_on", False)
         save_db()
         status = "✅ ON" if bot_settings["premium_emoji_on"] else "❌ OFF"
         answer_callback(call["id"], f"✨ Premium Emoji {status}", show_alert=True)
-        edit_message(chat_id, msg_id, render_body_text("🕹 <b>ARIYAN CONTROL PANEL</b>"), reply_markup=abhi_control_keyboard())
+        edit_message(chat_id, msg_id, render_body_text("🕹 <b>Arman_Arafat CONTROL PANEL</b>"), reply_markup=abhi_control_keyboard())
 
     elif data == "manage_w_methods":
         edit_message(chat_id, msg_id, render_body_text("💳 <b>WITHDRAWAL METHODS</b>\n\nManage your withdrawal methods below:"), reply_markup=w_methods_keyboard())
