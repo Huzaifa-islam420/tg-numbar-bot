@@ -6773,19 +6773,19 @@ def handle_callback(call):
             "━━━━━━━━━━━━━━━━━━━━\n"
             "👨‍💻 <b>MAIN DEVELOPER</b>\n"
             "━━━━━━━━━━━━━━━━━━━━\n\n"
-            "🆔 <b>Name:</b> Ariyan Ahamed Ari\n"
-            "👤 <b>Username:</b> @Ariyan_Ahamed_Ari\n\n"
+            "🆔 <b>Name:</b> Huzaifa islam\n"
+            "👤 <b>Username:</b> @Huzaifa890\n\n"
             "━━━━━━━━━━━━━━━━━━━━\n\n"
-            "📣 <b>Channel:</b> @Ariyan_Earning_Shop\n"
-            "🌐 <b>Facebook:</b> <a href='https://www.facebook.com/valobashi.puttul'>Click Here</a>\n\n"
+            "📣 <b>Channel:</b> https://easybuy-virtualproduct-selling.vercel.app/\n"
+            "🌐 <b>Facebook:</b> <a href='https://www.facebook.com/mdhuzaifa.ahmed.16'>Click Here</a>\n\n"
             "━━━━━━━━━━━━━━━━━━━━\n"
-            "✨ <i>This bot is developed & maintained by Ariyan Ahamed Ari</i>\n"
+            "✨ <i>This bot is developed & maintained by Huzaifa</i>\n"
             "━━━━━━━━━━━━━━━━━━━━"
         )
         kb = {"inline_keyboard": [
-            [{"text": "👤 Profile", "url": "https://t.me/Ariyan_Ahamed_Ari", "style": "primary"},
-             {"text": "📣 Channel", "url": "https://t.me/Ariyan_Earning_Shop", "style": "success"}],
-            [{"text": "🌐 Facebook", "url": "https://www.facebook.com/valobashi.puttul", "style": "primary"}],
+            [{"text": "👤 Profile", "url": "https://t.me/Huzaifa islam", "style": "primary"},
+             {"text": "📣 Channel", "url": "https://easybuy-virtualproduct-selling.vercel.app/", "style": "success"}],
+            [{"text": "🌐 Facebook", "url": "https://www.facebook.com/mdhuzaifa.ahmed.16", "style": "primary"}],
             [{"text": "Back", "icon_custom_emoji_id": "5267490665117275176", "callback_data": "abhi_control", "style": "danger"}]
         ]}
         edit_message(chat_id, msg_id, dev_msg, reply_markup=kb)
